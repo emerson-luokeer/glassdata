@@ -2,6 +2,8 @@
 
 **Data pages with the full feel of a business-intelligence dashboard — live data, charts, and tables that read as decisions — without the weight of a BI platform.**
 
+**Get the complete edition on Agensi:** [https://agensi.io/skills/glassdata](https://agensi.io/skills/glassdata)
+
 ## In plain words
 
 Most data pages fail in one of two ways. Either they are assembled from loose components — a chart here, a table there, filters that only half agree with each other — and the reader has to do the thinking the page should have done. Or they are built inside a heavy BI platform, with all the machinery, cost, and slowness that comes with it.
