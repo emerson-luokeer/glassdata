@@ -56,13 +56,13 @@ That is the outline. The full method — the complete rules of each movement, th
 
 GlassData is one of four skills built together, on the same method spine. In the family's order:
 
-- **CodeLine** — Programming: the machinery — how code is born, is controlled, runs, and is assembled into an application.
-- **VivoMap** — the living map that links the construction's decisions, screens, and functions. ([repository on GitHub](https://github.com/emerson-luokeer/vivomap) · on Agensi as *VivoMap*)
-- **DataKeep** — Back-end: where data lives with guarantees, and through which everything goes live.
-- **GlassData** — Front-end: the interface — whole websites that present data, with tables, charts, and panels as the core.
-- **VivoPlant** — The complete package: the four together, mounted and checked against each other. ([repository on GitHub](https://github.com/emerson-luokeer/vivoplant) · on Agensi as *VivoPlant*)
+- **CodeLine** — Programming: the machinery — how code is born, is controlled, runs, and is assembled into an application. ([repository on GitHub](https://github.com/emerson-luokeer/codeline) · [CodeLine on Agensi](https://agensi.io/skills/codeline))
+- **VivoMap** — the living map that links the construction's decisions, screens, and functions. ([repository on GitHub](https://github.com/emerson-luokeer/vivomap) · [VivoMap on Agensi](https://agensi.io/skills/vivomap))
+- **DataKeep** — Back-end: where data lives with guarantees, and through which everything goes live. ([repository on GitHub](https://github.com/emerson-luokeer/datakeep) · [DataKeep on Agensi](https://agensi.io/skills/datakeep))
+- **GlassData** — Front-end: the interface — whole websites that present data, with tables, charts, and panels as the core. ([GlassData on Agensi](https://agensi.io/skills/glassdata))
+- **VivoPlant** — The complete package: the four together, mounted and checked against each other. ([repository on GitHub](https://github.com/emerson-luokeer/vivoplant) · [VivoPlant on Agensi](https://agensi.io/skills/vivoplant))
 
-Each one is complete on its own, and each one points to the next, so the four complete each other. Together, they hand work to each other through declared contracts — and the map keeps the whole set visible. The four together also form **VivoPlant**, the complete package. No sister is linked here until her own showcase is published.
+Each one is complete on its own, and each one points to the next, so the four complete each other. Together, they hand work to each other through declared contracts — and the map keeps the whole set visible. The four together also form **VivoPlant**, the complete package. Every sister's showcase and store page are linked above.
 
 ## Declared limits
 
